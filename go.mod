@@ -1,12 +1,12 @@
 module github.com/USA-RedDragon/truenas-exporter
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/USA-RedDragon/configulator/v2/cmd/configulator
 
 require (
 	github.com/USA-RedDragon/configulator/v2 v2.6.5
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/goccy/go-yaml v1.19.2
 	github.com/lmittmann/tint v1.2.1
 	github.com/prometheus/client_golang v1.25.0
